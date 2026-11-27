@@ -14,3 +14,7 @@ footer:has(.donations){display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 
 footer:has(.donations){padding-bottom:8px}
 
 .extension-notice{border:1px solid var(--accent);border-inline-start:4px solid var(--accent);border-radius:10px;background:#27201b;padding:16px 20px;margin:0 0 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.extension-notice h2{font-size:18px;margin:0 0 5px}.extension-notice p{font-size:14px;color:var(--text);margin:0;max-width:720px}.extension-notice-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.extension-notice a{color:var(--accent);font-size:14px}.extension-notice button{font-size:14px;padding:8px 12px}.extension-notice.is-checking{border-color:var(--line);background:var(--panel)}@media(max-width:800px){.extension-notice{padding:14px}.extension-notice-actions{gap:10px}}
+
+.upload-panel{margin-top:20px;border-top:1px solid var(--line);padding-top:18px;text-align:start}.upload-panel h2{margin-bottom:10px}.upload-panel form{display:grid;gap:12px}.upload-panel label{display:grid;gap:6px}.upload-panel textarea{width:100%;box-sizing:border-box}.upload-actions{display:flex;gap:8px;flex-wrap:wrap}.upload-panel progress{width:100%;margin-top:14px}.upload-panel a{color:var(--accent)}.upload-panel [role=status]{overflow-wrap:anywhere}
+
+#uploadPosterPreview{display:block;width:100%;height:auto;margin:10px 0;border-radius:8px}#uploadPosterPanel .check{display:flex;align-items:center}#uploadPosterPanel a{display:inline-block;margin:8px 12px 8px 0}
