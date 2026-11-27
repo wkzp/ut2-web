@@ -1,0 +1,26 @@
+UT2 — Free Use License, version 1.0
+Copyright (c) 2026 wkzp. All rights reserved except as expressly granted below.
+
+Permission is granted, free of charge, to use, copy, modify and distribute UT2,
+including modified versions, subject to the following conditions:
+
+1. You may not sell UT2, its copies, modified versions or licenses, or charge
+   for access to UT2 or for providing its encryption/decryption functionality
+   as a paid service, without separate permission from the copyright holder.
+2. Using UT2 to prepare, publish, distribute or view content is permitted free
+   of charge, including monetized channels, paid subscriptions, paid courses,
+   and selling access codes or passwords to your content. Charging for that
+   content does not count as selling UT2 or access to its functionality.
+3. Redistributions must retain this license and attribution to the copyright
+   holder. Modified versions must identify that they have been modified.
+4. Rights to sell or distribute paid/pro versions require separate permission;
+   no such rights are granted by this license.
+
+This license applies only to UT2 code and materials owned by its copyright
+holder. Third-party components retain their own licenses, as listed in
+THIRD-PARTY.txt. In particular, an MIT license supplied for a dependency does
+not license UT2 as a whole under MIT.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER IS
+NOT LIABLE FOR CLAIMS OR DAMAGES ARISING FROM USE OF THE SOFTWARE.
