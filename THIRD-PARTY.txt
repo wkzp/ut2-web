@@ -1,5 +1,5 @@
 Argon2 browser bundle: Copyright 2021 Antelle; MIT; ARGON2-LICENSE.txt.
-Mediabunny 1.66.3: MPL-2.0; MEDIABUNNY-LICENSE.txt. Unmodified readable module is included as mediabunny.mjs. Upstream source: https://github.com/Vanilagy/mediabunny .
+Mediabunny 1.66.3: MPL-2.0; MEDIABUNNY-LICENSE.txt. Readable module with fractional CodecDelay correction is included as mediabunny.mjs. Upstream source: https://github.com/Vanilagy/mediabunny .
 YouTube.js 18.2.0: MIT; YOUTUBEJS-LICENSE.txt; bundled dependencies notices in YOUTUBEJS-DEPENDENCIES.txt. Upstream https://github.com/LuanRT/YouTube.js .
 qrcode-generator1.4.4: Copyright2009 Kazuhiko Arase; MIT; QRCODE-LICENSE.txt. Original code with ESM export adapter.
 Demo is a public UT2 example with an explicitly public test password.

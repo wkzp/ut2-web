@@ -18,3 +18,5 @@ footer:has(.donations){padding-bottom:8px}
 .upload-panel{margin-top:20px;border-top:1px solid var(--line);padding-top:18px;text-align:start}.upload-panel h2{margin-bottom:10px}.upload-panel form{display:grid;gap:12px}.upload-panel label{display:grid;gap:6px}.upload-panel textarea{width:100%;box-sizing:border-box}.upload-actions{display:flex;gap:8px;flex-wrap:wrap}.upload-panel progress{width:100%;margin-top:14px}.upload-panel a{color:var(--accent)}.upload-panel [role=status]{overflow-wrap:anywhere}
 
 #uploadPosterPreview{display:block;width:100%;height:auto;margin:10px 0;border-radius:8px}#uploadPosterPanel .check{display:flex;align-items:center}#uploadPosterPanel a{display:inline-block;margin:8px 12px 8px 0}
+
+.controls #volume{flex:0 1 80px;width:80px;min-width:40px}

@@ -13653,7 +13653,7 @@ var MatroskaDemuxer = class extends Demuxer {
       if (track.defaultDurationNs !== null) {
         track.defaultDuration = this.currentSegment.timestampFactor * track.defaultDurationNs / 1e9;
       }
-      track.codecDelay = Math.round(this.currentSegment.timestampFactor * track.codecDelayNs / 1e9);
+      track.codecDelay = this.currentSegment.timestampFactor * track.codecDelayNs / 1e9;
     }
     for (const cuePoint of this.currentSegment.cuePoints) {
       const track = this.currentSegment.idToTrack.get(cuePoint.trackId);
