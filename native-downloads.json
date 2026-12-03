@@ -1,25 +1,25 @@
 {
-  "version": "alpha.1",
+  "version": "alpha.2",
   "date": "2026-12-03",
-  "release": "https://github.com/wkzp/ut2-web/releases/tag/linux-alpha.1-20261203",
+  "release": "https://github.com/wkzp/ut2-web/releases/tag/linux-alpha.2-20261203",
   "assets": [
     {
-      "name": "ut2-desktop_0.1.0.alpha.1-1_amd64.deb",
-      "bytes": 118570716,
-      "sha256": "38d959f6cad2d767ed83eab35dad2af7e15951100f67208a1acc273145b759ee",
-      "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.1-20261203/ut2-desktop_0.1.0.alpha.1-1_amd64.deb"
+      "name": "ut2-desktop_0.1.0.alpha.2-1_amd64.deb",
+      "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.2-20261203/ut2-desktop_0.1.0.alpha.2-1_amd64.deb",
+      "bytes": 118649656,
+      "sha256": "487700b86fba547fa6877fb5f4d54fb345a478abac2380fbcbc3de29bafd7ae4"
     },
     {
-      "name": "ut2-desktop-0.1.0.alpha.1-1.x86_64.rpm",
-      "bytes": 118641785,
-      "sha256": "83abe213aff7823663ea606453aa701b29cd937a3ecefca5974d29c5d7e5a4e9",
-      "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.1-20261203/ut2-desktop-0.1.0.alpha.1-1.x86_64.rpm"
+      "name": "ut2-desktop-0.1.0.alpha.2-1.x86_64.rpm",
+      "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.2-20261203/ut2-desktop-0.1.0.alpha.2-1.x86_64.rpm",
+      "bytes": 118731793,
+      "sha256": "f9cae73b2232b1ae7f2ea7cae03471b908180712e7ed2603c4d80c058ba28992"
     },
     {
-      "name": "ut2-linux-x86_64-alpha.1.tar.xz",
-      "bytes": 118416636,
-      "sha256": "47d1e54c5b09d5b48ddf3f69ab7f2941eb4710d45ccb52657eb193203ce108eb",
-      "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.1-20261203/ut2-linux-x86_64-alpha.1.tar.xz"
+      "name": "ut2-linux-x86_64-alpha.2.tar.xz",
+      "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.2-20261203/ut2-linux-x86_64-alpha.2.tar.xz",
+      "bytes": 118502392,
+      "sha256": "1a0a7e5d97e2387b47ee43225de32ee8887e577935329d780fa74c1c49adda43"
     }
   ]
 }

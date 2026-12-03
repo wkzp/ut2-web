@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "releases": [
+    {
+      "version": "0.1.0-alpha.2",
+      "notes": "Linux alpha.2: signed update checks, verified downloads and installation by button. Package updates preserve settings; archive updates keep the previous folder. Includes the video fullscreen fix.",
+      "assets": [
+        {
+          "kind": "deb",
+          "target": "linux-x86_64",
+          "name": "ut2-desktop_0.1.0.alpha.2-1_amd64.deb",
+          "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.2-20261203/ut2-desktop_0.1.0.alpha.2-1_amd64.deb",
+          "bytes": 118649656,
+          "unpacked_bytes": 211256189,
+          "sha256": "487700b86fba547fa6877fb5f4d54fb345a478abac2380fbcbc3de29bafd7ae4"
+        },
+        {
+          "kind": "rpm",
+          "target": "linux-x86_64",
+          "name": "ut2-desktop-0.1.0.alpha.2-1.x86_64.rpm",
+          "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.2-20261203/ut2-desktop-0.1.0.alpha.2-1.x86_64.rpm",
+          "bytes": 118731793,
+          "unpacked_bytes": 211256189,
+          "sha256": "f9cae73b2232b1ae7f2ea7cae03471b908180712e7ed2603c4d80c058ba28992"
+        },
+        {
+          "kind": "archive",
+          "target": "linux-x86_64",
+          "name": "ut2-linux-x86_64-alpha.2.tar.xz",
+          "url": "https://github.com/wkzp/ut2-web/releases/download/linux-alpha.2-20261203/ut2-linux-x86_64-alpha.2.tar.xz",
+          "bytes": 118502392,
+          "unpacked_bytes": 211256189,
+          "sha256": "1a0a7e5d97e2387b47ee43225de32ee8887e577935329d780fa74c1c49adda43"
+        }
+      ]
+    }
+  ]
+}
