@@ -2,17 +2,17 @@
   "format": 1,
   "releases": [
     {
-      "version": "0.1.0-alpha.2",
-      "notes": "First Windows x64 alpha for owner testing. Full folder required; native Windows hardware acceptance remains pending.",
+      "version": "0.1.0-alpha.3",
+      "notes": "Windows playback hotfix: prevent permanent late-frame suppression; visible Play/Pause controls. Native Windows10 acceptance remains pending.",
       "assets": [
         {
           "kind": "zip",
           "target": "windows-x86_64",
-          "name": "ut2-windows-x86_64-alpha.2.zip",
-          "url": "https://github.com/wkzp/ut2-web/releases/download/windows-alpha.2-20261205/ut2-windows-x86_64-alpha.2.zip",
-          "bytes": 157219255,
-          "unpacked_bytes": 209626278,
-          "sha256": "fccf5deefe7a47f1f6b8ea50e74bce7facc3f80892851fde53019694ca6b6ed1"
+          "name": "ut2-windows-x86_64-alpha.3.zip",
+          "url": "https://github.com/wkzp/ut2-web/releases/download/windows-alpha.3-20261205/ut2-windows-x86_64-alpha.3.zip",
+          "bytes": 157231714,
+          "unpacked_bytes": 209660695,
+          "sha256": "c4e97a5a0240336e68efb5fe640d80f0b0b1c66a2f476c9042337007d3996a8e"
         }
       ]
     }
