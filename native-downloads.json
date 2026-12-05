@@ -21,5 +21,18 @@
       "bytes": 118502392,
       "sha256": "1a0a7e5d97e2387b47ee43225de32ee8887e577935329d780fa74c1c49adda43"
     }
-  ]
+  ],
+  "windows": {
+    "version": "alpha.2",
+    "date": "2026-12-05",
+    "release": "https://github.com/wkzp/ut2-web/releases/tag/windows-alpha.2-20261205",
+    "assets": [
+      {
+        "name": "ut2-windows-x86_64-alpha.2.zip",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/windows-alpha.2-20261205/ut2-windows-x86_64-alpha.2.zip",
+        "bytes": 157219255,
+        "sha256": "fccf5deefe7a47f1f6b8ea50e74bce7facc3f80892851fde53019694ca6b6ed1"
+      }
+    ]
+  }
 }
