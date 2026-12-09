@@ -34,5 +34,25 @@
         "sha256": "c4e97a5a0240336e68efb5fe640d80f0b0b1c66a2f476c9042337007d3996a8e"
       }
     ]
+  },
+  "android": {
+    "version": "alpha.1",
+    "date": "2026-12-10",
+    "release": "https://github.com/wkzp/ut2-web/releases/tag/android-alpha.1-20261210",
+    "testRelease": true,
+    "assets": [
+      {
+        "name": "ut2-android-universal-alpha.1.apk",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.1-20261210/ut2-android-universal-alpha.1.apk",
+        "bytes": 56991546,
+        "sha256": "c19d44495dbba2a4a55c4e5094380de3abb31a6527ef764f9da804747c6cda61"
+      },
+      {
+        "name": "ut2-android-alpha.1-third-party-materials.zip",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.1-20261210/ut2-android-alpha.1-third-party-materials.zip",
+        "bytes": 42704909,
+        "sha256": "4eb6c16d02e069eb856c759c404177b0427bac86d26c5764cf9b3fc6edc88acf"
+      }
+    ]
   }
 }
