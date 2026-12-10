@@ -36,20 +36,20 @@
     ]
   },
   "android": {
-    "version": "alpha.6",
+    "version": "alpha.7",
     "date": "2026-12-10",
-    "release": "https://github.com/wkzp/ut2-web/releases/tag/android-alpha.6-20261210",
+    "release": "https://github.com/wkzp/ut2-web/releases/tag/android-alpha.7-20261210",
     "testRelease": true,
     "assets": [
       {
-        "name": "ut2-android-universal-alpha.6.apk",
-        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.6-20261210/ut2-android-universal-alpha.6.apk",
-        "bytes": 57173464,
-        "sha256": "7f69690a74a461428268d729b6c2354e2b461c1b3153af990b64e63ce5edd9be"
+        "name": "ut2-android-universal-alpha.7.apk",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.7-20261210/ut2-android-universal-alpha.7.apk",
+        "bytes": 57191240,
+        "sha256": "4e8c8e8827d0f8c1d1479821b2482405f7cd254944d90fa50ae0b6e22189de95"
       },
       {
         "name": "ut2-android-alpha.4-third-party-materials.zip",
-        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.6-20261210/ut2-android-alpha.4-third-party-materials.zip",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.7-20261210/ut2-android-alpha.4-third-party-materials.zip",
         "bytes": 42706798,
         "sha256": "b9a6cfa99f58c89a546958415fa9cfe607a19393ac83a2343aa4375e376192b3"
       }
