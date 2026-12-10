@@ -36,20 +36,20 @@
     ]
   },
   "android": {
-    "version": "alpha.4",
+    "version": "alpha.5",
     "date": "2026-12-10",
-    "release": "https://github.com/wkzp/ut2-web/releases/tag/android-alpha.4-20261210",
+    "release": "https://github.com/wkzp/ut2-web/releases/tag/android-alpha.5-20261210",
     "testRelease": true,
     "assets": [
       {
-        "name": "ut2-android-universal-alpha.4.apk",
-        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.4-20261210/ut2-android-universal-alpha.4.apk",
-        "bytes": 57002212,
-        "sha256": "cc0122abbca778eb0eba1e1777ef39291586a4473c8f198f8fca403db1fbad93"
+        "name": "ut2-android-universal-alpha.5.apk",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.5-20261210/ut2-android-universal-alpha.5.apk",
+        "bytes": 57173180,
+        "sha256": "6aa89af264f8446dc8ca5e09521aaa1f5a4e65466cf2f375a7e61fc0bb19500e"
       },
       {
         "name": "ut2-android-alpha.4-third-party-materials.zip",
-        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.4-20261210/ut2-android-alpha.4-third-party-materials.zip",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.5-20261210/ut2-android-alpha.4-third-party-materials.zip",
         "bytes": 42706798,
         "sha256": "b9a6cfa99f58c89a546958415fa9cfe607a19393ac83a2343aa4375e376192b3"
       }
