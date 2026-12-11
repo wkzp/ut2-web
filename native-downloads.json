@@ -23,15 +23,15 @@
     }
   ],
   "windows": {
-    "version": "alpha.3",
-    "date": "2026-12-05",
-    "release": "https://github.com/wkzp/ut2-web/releases/tag/windows-alpha.3-20261205",
+    "version": "alpha.4",
+    "date": "2026-12-11",
+    "release": "https://github.com/wkzp/ut2-web/releases/tag/windows-alpha.4-20261211",
     "assets": [
       {
-        "name": "ut2-windows-x86_64-alpha.3.zip",
-        "url": "https://github.com/wkzp/ut2-web/releases/download/windows-alpha.3-20261205/ut2-windows-x86_64-alpha.3.zip",
-        "bytes": 157231714,
-        "sha256": "c4e97a5a0240336e68efb5fe640d80f0b0b1c66a2f476c9042337007d3996a8e"
+        "name": "ut2-windows-x86_64-alpha.4.zip",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/windows-alpha.4-20261211/ut2-windows-x86_64-alpha.4.zip",
+        "bytes": 157235573,
+        "sha256": "89595516d7e92b136fb1c1abf8b22f343b6c568bdd6374adbec67946784589d1"
       }
     ]
   },

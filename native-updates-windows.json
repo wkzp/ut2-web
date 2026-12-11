@@ -2,17 +2,17 @@
   "format": 1,
   "releases": [
     {
-      "version": "0.1.0-alpha.3",
-      "notes": "Windows playback hotfix: prevent permanent late-frame suppression; visible Play/Pause controls. Native Windows10 acceptance remains pending.",
+      "version": "0.1.0-alpha.4",
+      "notes": "Faster CPU decoding and tile restoration. Paired synthetic PE/Wine stage time 52.5 to 32.3 ms; real Windows performance still requires owner verification. Extract the complete ZIP into a new folder.",
       "assets": [
         {
           "kind": "zip",
           "target": "windows-x86_64",
-          "name": "ut2-windows-x86_64-alpha.3.zip",
-          "url": "https://github.com/wkzp/ut2-web/releases/download/windows-alpha.3-20261205/ut2-windows-x86_64-alpha.3.zip",
-          "bytes": 157231714,
-          "unpacked_bytes": 209660695,
-          "sha256": "c4e97a5a0240336e68efb5fe640d80f0b0b1c66a2f476c9042337007d3996a8e"
+          "name": "ut2-windows-x86_64-alpha.4.zip",
+          "url": "https://github.com/wkzp/ut2-web/releases/download/windows-alpha.4-20261211/ut2-windows-x86_64-alpha.4.zip",
+          "bytes": 157235573,
+          "unpacked_bytes": 209692809,
+          "sha256": "89595516d7e92b136fb1c1abf8b22f343b6c568bdd6374adbec67946784589d1"
         }
       ]
     }
