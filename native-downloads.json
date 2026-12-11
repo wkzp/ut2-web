@@ -36,20 +36,20 @@
     ]
   },
   "android": {
-    "version": "alpha.10",
+    "version": "alpha.11",
     "date": "2026-12-11",
-    "release": "https://github.com/wkzp/ut2-web/releases/tag/android-alpha.10-20261211",
+    "release": "https://github.com/wkzp/ut2-web/releases/tag/android-alpha.11-20261211",
     "testRelease": true,
     "assets": [
       {
-        "name": "ut2-android-universal-alpha.10.apk",
-        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.10-20261211/ut2-android-universal-alpha.10.apk",
-        "bytes": 57199484,
-        "sha256": "9b1af074e23c91c246e9bd5688792a5c4509d9498fd77f5c38700dbcf430e105"
+        "name": "ut2-android-universal-alpha.11.apk",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.11-20261211/ut2-android-universal-alpha.11.apk",
+        "bytes": 57199488,
+        "sha256": "4d983b9f3f6f82be42bb1d42fb58e2af7aa579c926656494b88bb7417911a679"
       },
       {
-        "name": "ut2-android-alpha.10-third-party-materials.zip",
-        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.10-20261211/ut2-android-alpha.10-third-party-materials.zip",
+        "name": "ut2-android-alpha.11-third-party-materials.zip",
+        "url": "https://github.com/wkzp/ut2-web/releases/download/android-alpha.11-20261211/ut2-android-alpha.11-third-party-materials.zip",
         "bytes": 42406280,
         "sha256": "523d8873c99ad175812ed62728eb01fc3384e74a0222030a2910ef05445012f7"
       }
